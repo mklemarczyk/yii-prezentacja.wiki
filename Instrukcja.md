@@ -29,10 +29,16 @@ internetowych (tj. katalog root w folderze z serwerem)
   1. Otwieramy konsolę (terminal/cmd)
   1. Przechodzimy do katalogu z aplikacją
   1. Definiujemy położenie pliku **php.exe**
-    - `` set PHP_COMMAND=C:\MojSerwer\php\php.exe``
-  1. Uruchamiamy skrypt 
+    - ``set PHP_COMMAND=C:\MojSerwer\php\php.exe``
+  1. Uruchamiamy skrypt init.bat poleceniem
+    - ``init.bat``
+  1. Wybieramy środowisko projektowe (tj. Development)
+    - ``0``
+  1. Zatwierdzamy wybór
+    - ``yes``
 
 ## Rozpoczęcie
+1. 
 
 ## Wyjaśnienie pojęć
 ### Środowiska aplikacji
