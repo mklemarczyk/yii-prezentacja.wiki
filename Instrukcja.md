@@ -17,7 +17,7 @@ internetowych (tj. katalog root w folderze z serwerem)
 > **Założenia:** Folder zawierający serwer nazywa się **MojSerwer** i jest na dysku C:\\. Został zmieniony domyślny port MySQL z 3307 na **3306**. Został zmieniony domyślny port HTTP z 8080 na **8088**. Folder zawierający szkielet aplikacji nazywa się **Aplika** i jest w katalogu C:\\**MojSerwer**\\root. Dalszy ciąg instrukcji będzie zakładał, że obecnie przebywamy w katalogu z naszą aplikacją (tj. C:\\**MojSerwer**\\root\\**Aplika**). Adres pod jakim jest dostępna aplikacja to http://localhost:**8088**/**Aplika**.
 
 1. Sprawdzamy czy na pewno nasz serwer spełnia wszystkie **podstawowe** wymagania Yii.
-  1. W tym celu otwieramy stronę http://localhost:8088/Aplika/requirements.php
+  1. W tym celu otwieramy stronę http://localhost:**8088**/**Aplika**/requirements.php
   1. Na stronie powinien zostać wyświetlony komunikat w ramce _"Your server configuration satisfies the minimum requirements by this application."_
   1. W przypadku błędu dostaniemy jego opis w czerwonej ramce. Jest to równoznaczne z brakiem możliwości użycia Yii na tym serwerze.
   1. Pozostałe ostrzeżenia nie są istotne dla naszej aplikacji, dotyczą często modułów wspierających języki Chiński, Japoński czy Rosyjski.
@@ -27,6 +27,9 @@ internetowych (tj. katalog root w folderze z serwerem)
   1. Zapisujemy plik z konfiguracją
 1. Inicjalizujemy środowisko w aplikacji
   - W naszej aplikacji są dwa środowiska (rodzaje konfiguracji). Production (prod) - środowisko produkcyjne, gdy publikujemy naszą aplikację oraz Development (dev) - środowisko projektowe, gdy dopiero tworzymy nasz projekt.
-  1. 
+  1. Otwieramy konsolę (terminal/cmd)
+  1. Przechodzimy do katalogu z aplikacją
+  1. Definiujemy położenie pliku **php.exe**
+    - set PHP_COMMAND=C:\\**MojSerwer**\\php\\php.exe
 
 ## Rozpoczęcie
