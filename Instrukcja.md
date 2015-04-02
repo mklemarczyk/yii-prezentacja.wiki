@@ -36,6 +36,8 @@ internetowych (tj. katalog root w folderze z serwerem)
     - ``0``
   1. Zatwierdzamy wybór
     - ``yes``
+1. Sprawdzamy czy środowisko zostało poprawnie zainicjowane poprzez otworzenie naszej strony z aplikacją w przeglądarce
+  - http://localhost:**8088**/**Aplika**/frontend/web/
 
 ## Rozpoczęcie
 1. 
