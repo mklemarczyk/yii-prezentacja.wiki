@@ -46,8 +46,24 @@ internetowych (tj. katalog root w folderze z serwerem)
   - http://localhost:**8088**/**Aplika**/frontend/web/
 
 ## Rozpoczęcie
-1. 
+### 1. Tworzenie modeli
+> Modele będziemy tworzyć przy pomocy narzędzia Gii, którego dokumentacja jest na stronie http://www.yiiframework.com/doc-2.0/guide-tool-gii.html
+
+### 2. Tworzenie kontrolerów
+> Kontrolery będziemy tworzyć przy pomocy narzędzia Gii, którego dokumentacja jest na stronie http://www.yiiframework.com/doc-2.0/guide-tool-gii.html
 
 ## Wyjaśnienie pojęć
 ### Środowiska aplikacji
 W naszej aplikacji są dwa środowiska (rodzaje konfiguracji). Production (prod) - środowisko produkcyjne, gdy publikujemy naszą aplikację oraz Development (dev) - środowisko projektowe, gdy dopiero tworzymy nasz projekt.
+
+### Model
+Klasa zawierająca definicję pewnej struktury danych. Może reprezentować rekord tabeli z bazy danych. Głównym zadaniem jest składowanie danych oraz weryfikacja tych danych.
+- Więcej informacji: http://www.yiiframework.com/doc-2.0/guide-structure-models.html
+
+### Kontroler
+Klasa zawierająca zbiór funkcji nazywanych akcjami. Akcje odpowiadają za pobieranie i przetwarzanie danych w aplikacji. Dodatkowo wynikiem działania, każdej z akcji powinno być zlecenie wyświetlenia określonego widoku, bądź przekierowanie na inną stronę. Odpowiada również za przekazanie danych do widoku w postaci modeli, bez którego niemożliwe jest wyświetlenie danych z bazy danych.
+- Więcej informacji: http://www.yiiframework.com/doc-2.0/guide-structure-controllers.html
+
+### Widok
+Plik PHP zawierający kod HTML połączony ze wstawkami z języka PHP (tj. elementami kodu ujętymi w znaczniki ```<?php``` ```?>``` lub ```<?=``` ```?>```. Umożliwia wyświetlenie danych z modeli na stronie internetowej.
+- Więcej informacji: http://www.yiiframework.com/doc-2.0/guide-structure-views.html
