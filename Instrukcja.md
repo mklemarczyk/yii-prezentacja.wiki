@@ -1,0 +1,13 @@
+## Przygotowanie
+1. Należy przygotować http server zawierający interpreter PHP w wersji min. 5.4
+  1. Pobieramy UsbWebServer w wersji 5.6 (wersja ta zawiera PHP w wersji 5.4.17, co wystarczy do wykonania naszej aplikacji)
+  1. Wypakowujemy plik z serwerem w dowolnym miejscu (zaleca się aby nazwa folderu nie zawierała spacji, a pełna ścieżka była jak najkrótsza)
+  1. Uruchamiamy usbwebserver.exe, wybieramy język
+  1. Na zakładce Settings/Ustawienia zmieniamy port serwera baz danych z 3307 na 3306 (tj. domyślny port dla serwera MySQL)
+1. Należy pobrać i rozpakować szkielet aplikacji Yii 2.0
+  1. Pobieramy "Yii 2 with advanced application template" ze strony http://www.yiiframework.com
+1. Należy stworzyć strukturę bazy danych na wybranym serwerze baz danych (w tej instrukcji będziemy używać MySQL dostarczonego z serwerem UsbWebServer)
+
+## Konfiguracja
+
+## Rozpoczęcie
