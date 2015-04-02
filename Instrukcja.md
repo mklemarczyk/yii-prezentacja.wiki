@@ -4,6 +4,7 @@
  - Interpreter PHP w wesji min 5.4, dostępny w ramach UsbWebServer
  - Serwer baz danych MySQL, dostępny w ramach UsbWebServer
  - Narzędzie PHPMyAdmin umożliwiające zarządzanie bazami danych na serwerze MySQL, dostępne w ramach UsbWebServer
+ - Szkielet aplikacji Yii 2.0
 
 1. Należy przygotować http server zawierający interpreter PHP w wersji min. 5.4
   1. Pobieramy UsbWebServer w wersji 5.6 (wersja ta zawiera PHP w wersji 5.4.17, co wystarczy do wykonania naszej aplikacji)
