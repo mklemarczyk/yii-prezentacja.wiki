@@ -26,10 +26,14 @@ internetowych (tj. katalog root w folderze z serwerem)
   1. Wpisujemy nazwę naszej bazy danych, nazwę użytkownika oraz hasło. (**info** jeśli używamy serwera UsbWebServer, to domyślny użytkownik i hasło są wypisane na stronie logowania do phpmyadmin)
   1. Zapisujemy plik z konfiguracją
 1. Inicjalizujemy środowisko w aplikacji
-  - W naszej aplikacji są dwa środowiska (rodzaje konfiguracji). Production (prod) - środowisko produkcyjne, gdy publikujemy naszą aplikację oraz Development (dev) - środowisko projektowe, gdy dopiero tworzymy nasz projekt.
   1. Otwieramy konsolę (terminal/cmd)
   1. Przechodzimy do katalogu z aplikacją
   1. Definiujemy położenie pliku **php.exe**
-    - set PHP_COMMAND=C:\\**MojSerwer**\\php\\php.exe
+    - `` set PHP_COMMAND=C:\MojSerwer\php\php.exe``
+  1. Uruchamiamy skrypt 
 
 ## Rozpoczęcie
+
+## Wyjaśnienie pojęć
+### Środowiska aplikacji
+W naszej aplikacji są dwa środowiska (rodzaje konfiguracji). Production (prod) - środowisko produkcyjne, gdy publikujemy naszą aplikację oraz Development (dev) - środowisko projektowe, gdy dopiero tworzymy nasz projekt.
