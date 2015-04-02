@@ -14,7 +14,13 @@ internetowych (tj. katalog root w folderze z serwerem)
   - Do stworzenia struktury bazy danych MySQL można użyć narzędzia phpmyadmin, które jest wbudowane w serwer UsbWebServer. Aby je uruchomić, wystarczy wybrać przycisk PHPMyAdmin z panelu zarządzania serwerem.
 
 ## Konfiguracja
-> **Założenia:** Folder zawierający serwer nazywa się **MojSerwer** i jest na dysku C:\\. Został zmieniony domyślny port MySQL z 3307 na **3306**. Został zmieniony domyślny port HTTP z 8080 na **8088**. Folder zawierający szkielet aplikacji nazywa się **Aplika** i jest w katalogu C:\\**MojSerwer**\\root. Dalszy ciąg instrukcji będzie zakładał, że obecnie przebywamy w katalogu z naszą aplikacją (tj. C:\\**MojSerwer**\\root\\**Aplika**). Adres pod jakim jest dostępna aplikacja to http://localhost:**8088**/**Aplika**.
+> **Założenia:**
+ - Folder zawierający serwer nazywa się **MojSerwer** i jest na dysku C:\\.
+ - Został zmieniony domyślny port MySQL z 3307 na **3306**.
+ - Został zmieniony domyślny port HTTP z 8080 na **8088**.
+ - Folder zawierający szkielet aplikacji nazywa się **Aplika** i jest w katalogu C:\\**MojSerwer**\\root.
+ - Dalszy ciąg instrukcji będzie zakładał, że obecnie przebywamy w katalogu z naszą aplikacją (tj. C:\\**MojSerwer**\\root\\**Aplika**).
+ - Adres pod jakim jest dostępna aplikacja to http://localhost:**8088**/**Aplika**.
 
 1. Sprawdzamy czy na pewno nasz serwer spełnia wszystkie **podstawowe** wymagania Yii.
   1. W tym celu otwieramy stronę http://localhost:**8088**/**Aplika**/requirements.php
