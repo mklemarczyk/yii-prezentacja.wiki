@@ -14,6 +14,6 @@ internetowych (tj. katalog root w folderze z serwerem)
   - Do stworzenia struktury bazy danych MySQL można użyć narzędzia phpmyadmin, które jest wbudowane w serwer UsbWebServer. Aby je uruchomić, wystarczy wybrać przycisk PHPMyAdmin z panelu zarządzania serwerem.
 
 ## Konfiguracja
-> **Założenia:** Folder zawierający serwer nazywa się MojSerwer i jest na dysku C:\\. Został zmieniony domyślny port MySQL z 3307 na 3306. Został zmieniony domyślny port HTTP z 8080 na 8088.
+> **Założenia:** Folder zawierający serwer nazywa się MojSerwer i jest na dysku C:\\. Został zmieniony domyślny port MySQL z 3307 na 3306. Został zmieniony domyślny port HTTP z 8080 na 8088. Folder zawierający szkielet aplikacji nazywa się Aplika i jest w katalogu C:\\MojSerwer\\root.
 
 ## Rozpoczęcie
