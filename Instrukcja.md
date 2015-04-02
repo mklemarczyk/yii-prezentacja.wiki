@@ -1,4 +1,10 @@
 ## Przygotowanie
+> **Elementy, które przygotujemy:**
+ - Serwer HTTP w tym wypadku Apache2, dostępny w ramach UsbWebServer
+ - Interpreter PHP w wesji min 5.4, dostępny w ramach UsbWebServer
+ - Serwer baz danych MySQL, dostępny w ramach UsbWebServer
+ - Narzędzie PHPMyAdmin umożliwiające zarządzanie bazami danych na serwerze MySQL, dostępne w ramach UsbWebServer
+
 1. Należy przygotować http server zawierający interpreter PHP w wersji min. 5.4
   1. Pobieramy UsbWebServer w wersji 5.6 (wersja ta zawiera PHP w wersji 5.4.17, co wystarczy do wykonania naszej aplikacji)
   1. Wypakowujemy plik z serwerem w dowolnym miejscu (zaleca się aby nazwa folderu nie zawierała spacji, a pełna ścieżka była jak najkrótsza)
@@ -12,6 +18,8 @@
 internetowych (tj. katalog root w folderze z serwerem)
 1. Należy stworzyć strukturę bazy danych na wybranym serwerze baz danych (w tej instrukcji będziemy używać MySQL dostarczonego z serwerem UsbWebServer)
   - Do stworzenia struktury bazy danych MySQL można użyć narzędzia phpmyadmin, które jest wbudowane w serwer UsbWebServer. Aby je uruchomić, wystarczy wybrać przycisk PHPMyAdmin z panelu zarządzania serwerem.
+
+***
 
 ## Konfiguracja
 > **Założenia:**
@@ -45,12 +53,24 @@ internetowych (tj. katalog root w folderze z serwerem)
 1. Sprawdzamy czy środowisko zostało poprawnie zainicjowane poprzez otworzenie naszej strony z aplikacją w przeglądarce
   - http://localhost:**8088**/**Aplika**/frontend/web/
 
+***
+
 ## Rozpoczęcie
 ### 1. Tworzenie modeli
 > Modele będziemy tworzyć przy pomocy narzędzia Gii, którego dokumentacja jest na stronie http://www.yiiframework.com/doc-2.0/guide-tool-gii.html
 
+1. Otwieramy naszą ulubioną przeglądarkę
+1. Przechodzimy na stronę: http://localhost:**8088**/**Aplika**/frontend/web/?r=gii
+1. Wybieramy "Model Generator"
+
 ### 2. Tworzenie kontrolerów
 > Kontrolery będziemy tworzyć przy pomocy narzędzia Gii, którego dokumentacja jest na stronie http://www.yiiframework.com/doc-2.0/guide-tool-gii.html
+
+1. Otwieramy naszą ulubioną przeglądarkę
+1. Przechodzimy na stronę: http://localhost:**8088**/**Aplika**/frontend/web/?r=gii
+1. Wybieramy "CRUD Generator"
+
+***
 
 ## Wyjaśnienie pojęć
 ### Środowiska aplikacji
