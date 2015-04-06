@@ -1,7 +1,7 @@
 ## Stworzenie projektu
-- Przygotowanie i konfiguracja [Część 1](http://1drv.ms/1CXm16R)
-- Tworzenie modelu 
-- Tworzenie kontrolera (CRUD) 
+- Przygotowanie i konfiguracja [Część 1](http://1drv.ms/1DbQSNb)
+- Tworzenie modelu [Część 2](http://1drv.ms/1FvRlcK)
+- Tworzenie kontrolera (CRUD) [Część 2](http://1drv.ms/1FvRlcK)
 - Opis działania widoków 
 
 ## Urozmaicenie projektu
