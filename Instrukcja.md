@@ -3,7 +3,7 @@ Spis treści
 - [Konfiguracja](#konfiguracja)
 - [Rozpoczęcie z Gii](#rozpocz%C4%99cie-z-gii)
   - [Tworzenie modeli](#1-tworzenie-modeli)
-  - [Tworzenie kontrolerów](#2-tworzenie-kontroler%C3%B3w-construction)
+  - [Tworzenie kontrolerów](#2-tworzenie-kontroler%C3%B3w)
 - [Wyjaśnienie pojęć](#wyja%C5%9Bnienie-poj%C4%99%C4%87)
 
 ## Przygotowanie
@@ -79,12 +79,24 @@ internetowych (tj. :file_folder: katalog root w folderze z serwerem)
  - Po wygenerowaniu podglądu mamy możliwość podejrzenia pliku poprzez kliknięcie w jego nazwę
 1. Zmiany zatwierdzamy klikając **Generate**
 
-### 2. Tworzenie kontrolerów :construction:
+### 2. Tworzenie kontrolerów
 > Kontrolery będziemy tworzyć przy pomocy narzędzia Gii, którego dokumentacja jest na stronie http://www.yiiframework.com/doc-2.0/guide-tool-gii.html
 
 1. Otwieramy naszą ulubioną przeglądarkę
 1. Przechodzimy na stronę: :globe_with_meridians: http://localhost:**8088**/**Aplika**/frontend/web/?r=gii
 1. Wybieramy "CRUD Generator"
+1. Podajemy pełną nazwę modelu (pole **Model Class**)
+  - np. ```common\models\Samolot```
+1. Wpisujemy nazwę modelu wyszukiwania (pole **Search Model Class**)
+  - np. ```common\models\SamolotSearch``` lub ```frontend\models\SamolotSearch```
+  - :information_source: Model wyszukiwania zostanie utworzony automatycznie
+  - :information_source: To pole jest opcjonalne
+1. Podajemy pełną nazwę kontrolera (pole **Controller Class**)
+  - np. ```frontend\controllers\SamolotController```
+1. Zaznaczamy pole **Enable I18N**, jeśli chcemy aby nasza aplikacja obsługiwała wiele języków
+1. Następnie klikamy przycisk **Preview**, celem wygenerowania podglądu zmian
+ - Po wygenerowaniu podglądu mamy możliwość podejrzenia pliku poprzez kliknięcie w jego nazwę
+1. Zmiany zatwierdzamy klikając **Generate**
 
 ***
 
