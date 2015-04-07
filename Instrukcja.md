@@ -1,3 +1,7 @@
+Spis treści
+- [Przygotowanie](#przygotowanie)
+- [Konfiguracja](#konfiguracja)
+
 ## Przygotowanie
 > **Elementy, które przygotujemy:**
  - Serwer HTTP w tym wypadku Apache2, dostępny w ramach UsbWebServer
@@ -56,7 +60,7 @@ internetowych (tj. :file_folder: katalog root w folderze z serwerem)
 
 ***
 
-## Rozpoczęcie
+## Rozpoczęcie z Gii
 ### 1. Tworzenie modeli :construction:
 > Modele będziemy tworzyć przy pomocy narzędzia Gii, którego dokumentacja jest na stronie http://www.yiiframework.com/doc-2.0/guide-tool-gii.html
 
