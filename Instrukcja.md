@@ -65,12 +65,19 @@ internetowych (tj. :file_folder: katalog root w folderze z serwerem)
 ***
 
 ## Rozpoczęcie z Gii
-### 1. Tworzenie modeli :construction:
+### 1. Tworzenie modeli
 > Modele będziemy tworzyć przy pomocy narzędzia Gii, którego dokumentacja jest na stronie http://www.yiiframework.com/doc-2.0/guide-tool-gii.html
 
 1. Otwieramy naszą ulubioną przeglądarkę
 1. Przechodzimy na stronę: :globe_with_meridians: http://localhost:**8088**/**Aplika**/frontend/web/?r=gii
-1. Wybieramy "Model Generator"
+1. Wybieramy **Model Generator**
+1. Podajemy nazwę tabeli dla której chcemy wygenerować model (pole **Table Name**)
+  - Można użyć znaku * aby wygenerować wszystkie modele
+1. Poprawiamy przestrzeń nazw na **common\\models** (pole **Namespace**)
+1. Zaznaczamy pole **Enable I18N**, jeśli chcemy aby nasza aplikacja obsługiwała wiele języków
+1. Następnie klikamy przycisk **Preview**, celem wygenerowania podglądu zmian
+ - Po wygenerowaniu podglądu mamy możliwość podejrzenia pliku poprzez kliknięcie w jego nazwę
+1. Zmiany zatwierdzamy klikając **Generate**
 
 ### 2. Tworzenie kontrolerów :construction:
 > Kontrolery będziemy tworzyć przy pomocy narzędzia Gii, którego dokumentacja jest na stronie http://www.yiiframework.com/doc-2.0/guide-tool-gii.html
