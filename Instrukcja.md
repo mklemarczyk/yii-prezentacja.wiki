@@ -2,6 +2,8 @@ Spis treści
 - [Przygotowanie](#przygotowanie)
 - [Konfiguracja](#konfiguracja)
 - [Rozpoczęcie z Gii](#rozpocz%C4%99cie-z-gii)
+  - [Tworzenie modeli](#1-tworzenie-modeli-construction)
+  - [Tworzenie kontrolerów](#2-tworzenie-kontroler%C3%B3w-construction)
 - [Wyjaśnienie pojęć](#wyja%C5%9Bnienie-poj%C4%99%C4%87)
 
 ## Przygotowanie
