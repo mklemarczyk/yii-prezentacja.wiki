@@ -5,9 +5,10 @@
 - Opis działania widoków 
 
 ## Urozmaicenie projektu
-- Dodanie pozycji w menu 
-- Dodanie listy rozwijalnej w widoku 
-- Dodanie dodatkowych ograniczeń w modelu 
+- Zmiana domyślnego języka [Część 3](http://1drv.ms/1GPPIs4)
+- Dodanie pozycji w menu [Część 3](http://1drv.ms/1GPPIs4)
+- Dodanie listy rozwijalnej w widoku [Część 3](http://1drv.ms/1GPPIs4)
+- Dodanie dodatkowych ograniczeń w modelu [Część 3](http://1drv.ms/1GPPIs4)
 - Dodanie komunikatu(alertu) w kontrolerze 
 
 #### Propozycje do kolejnych części filmów można zgłaszać za pomocą [Issues page](https://github.com/mklemarczyk/yii-prezentacja/issues)
