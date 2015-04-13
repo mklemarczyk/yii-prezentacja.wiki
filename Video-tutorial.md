@@ -11,5 +11,7 @@
 - Dodanie dodatkowych ograniczeń w modelu [Część 3](http://1drv.ms/1GPPIs4) [Więcej info](http://www.yiiframework.com/doc-2.0/guide-tutorial-core-validators.html)
 - Dodanie komunikatu(alertu) w kontrolerze 
 
+#### Napisy do filmów są dostępne osobno [link](https://github.com/mklemarczyk/yii-prezentacja/tree/master/napisy)
+
 #### Propozycje do kolejnych części filmów można zgłaszać za pomocą [Issues page](https://github.com/mklemarczyk/yii-prezentacja/issues)
 
