@@ -1,4 +1,6 @@
 ## Wytyczne do projektu
+
+
 1. Wszystkie klucze obce obsłużone
   1. Formularz - lista rozwijana zamiast pola ID
   1. Widok - wartość opisowa zamiast numeru ID
