@@ -1,14 +1,14 @@
-## Możliwe jest skonfigurowanie swojego projektu na Sigmie
+### Możliwe jest skonfigurowanie swojego projektu na Sigmie
 - W katalogu domowym, należy utworzyć folder **public_html**.
 - W folderze public_html należy umieścić folder z projektem (e.g. folder o nazwie advanced)
 - Pobrać z repo skrypt yii_chmod.sh, nadać mu prawa do wykonywania 700 i uruchomić.
 - Projekt jest dostępny pod adresem: ```http://sigma.inf.ug.edu.pl/~(login na sigmie)/advanced/```
 
-## Konfiguracja bazy danych
+### Konfiguracja bazy danych
 - Należy poprawić dane dostępu do bazy danych w pliku `environments\dev\common\config\main-local.php`
 - Zainicjować środowisko z terminala na sigmie, `./init`.
 
-## Migracja bazy danych ma PostgeSQL (opcjonalnie)
+### Migracja bazy danych ma PostgeSQL (opcjonalnie)
 :green_book: http://www.yiiframework.com/doc-2.0/guide-db-migrations.html
 - Tworzymy nowy plik w katalogu `console\migrations` o nazwie `m150101_185401_create_news_table.php`
 - Definiujemy strukturę bazy danych zgodnie z formatem:
@@ -44,5 +44,6 @@ class m150101_185401_create_news_table extends Migration
     }
 }
 ```
+- Aby uruchomić migrację należy uruchomić `./yii migrate`
 
-:warning: Note: Instrukcja nie została jeszcze przetestowana.
+:warning: Note: Instrukcja nie została jeszcze przetestowana. Proszę o komentarze w issue.
