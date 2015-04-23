@@ -7,6 +7,7 @@
 ### Konfiguracja bazy danych
 - Należy poprawić dane dostępu do bazy danych w pliku `environments\dev\common\config\main-local.php`
 - Zainicjować środowisko z terminala na sigmie, `./init`.
+
 #### Przykładowa konfiguracja:
 ```php
         'db' => [
