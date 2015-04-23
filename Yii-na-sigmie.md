@@ -1,8 +1,48 @@
 ## Możliwe jest skonfigurowanie swojego projektu na Sigmie
-- W katalogu domowym, należy utworzyć folder **public_html** z prawami dostępu 705.
+- W katalogu domowym, należy utworzyć folder **public_html**.
 - W folderze public_html należy umieścić folder z projektem (e.g. folder o nazwie advanced)
-- Wszystkie foldery wewnątrz powinny mieć prawa dostępu 705, a pliki 605.
-- Foldery /frontend/runtime oraz /frontend/web/assets powinny mieć prawa dostępu 707.
+- Pobrać z repo skrypt yii_chmod.sh, nadać mu prawa do wykonywania 700 i uruchomić.
 - Projekt jest dostępny pod adresem: ```http://sigma.inf.ug.edu.pl/~(login na sigmie)/advanced/```
+
+## Konfiguracja bazy danych
+- Należy poprawić dane dostępu do bazy danych w pliku `environments\dev\common\config\main-local.php`
+- Zainicjować środowisko z terminala na sigmie, `./init`.
+
+## Migracja bazy danych ma PostgeSQL (opcjonalnie)
+:green_book: http://www.yiiframework.com/doc-2.0/guide-db-migrations.html
+- Tworzymy nowy plik w katalogu `console\migrations` o nazwie `m150101_185401_create_news_table.php`
+- Definiujemy strukturę bazy danych zgodnie z formatem:
+```php
+use yii\db\Schema;
+use yii\db\Migration;
+
+class m150101_185401_create_news_table extends Migration
+{
+    public function safeUp()
+    {
+        $this->createTable('uzytkownik', [
+            'id' => Schema::TYPE_PK,
+            'imie' => Schema::TYPE_STRING . ' NOT NULL',
+            'nazwisko' => Schema::TYPE_STRING . ' NOT NULL',
+            'data_rejestracji' => Schema::TYPE_DATE . ' NOT NULL',
+        ]);
+
+        $this->createTable('post', [
+            'id' => Schema::TYPE_PK,
+            'tytul' => Schema::TYPE_STRING . ' NOT NULL',
+            'tresc' => Schema::TYPE_TEXT,
+            'uzytkownik_id' => Schema::TYPE_INT,
+        ]);
+        
+        $this->addForeignKey('FK_post_uzytkownik', 'post', 'uzytkownik_id', 'uzytkownik', 'id');
+    }
+
+    public function safeDown()
+    {
+        $this->dropTable('post');
+        $this->dropTable('uzytkownik');
+    }
+}
+```
 
 :warning: Note: Instrukcja nie została jeszcze przetestowana.
