@@ -23,7 +23,8 @@
 - :green_book: http://www.yiiframework.com/doc-2.0/guide-db-migrations.html
 - :blue_book: http://www.yiiframework.com/doc-2.0/yii-db-schema.html
 - Tworzymy nowy plik w katalogu `console\migrations` o nazwie `m150101_185401_create_news_table.php`
-- Definiujemy strukturę bazy danych zgodnie z formatem:
+
+#### Definiujemy strukturę bazy danych zgodnie z formatem:
 ```php
 use yii\db\Schema;
 use yii\db\Migration;
