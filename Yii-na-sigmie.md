@@ -28,6 +28,7 @@
 
 #### Definiujemy strukturę bazy danych zgodnie z formatem:
 ```php
+<?php
 use yii\db\Schema;
 use yii\db\Migration;
 
