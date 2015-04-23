@@ -1,8 +1,8 @@
 ### Możliwe jest skonfigurowanie swojego projektu na Sigmie
 - W katalogu domowym, należy utworzyć folder **public_html**.
 - W folderze public_html należy umieścić folder z projektem (e.g. folder o nazwie advanced)
-- Pobrać z repo skrypt yii_chmod.sh, nadać mu prawa do wykonywania 700 i uruchomić.
-- Projekt jest dostępny pod adresem: ```http://sigma.inf.ug.edu.pl/~(login na sigmie)/advanced/```
+- Pobrać z repo skrypt `yii_chmod.sh`, nadać mu prawa do wykonywania 700 i uruchomić (`./yii_chmod.sh`).
+- Projekt jest dostępny pod adresem: `http://sigma.inf.ug.edu.pl/~(login na sigmie)/advanced/`
 
 ### Konfiguracja bazy danych
 - Należy poprawić dane dostępu do bazy danych w pliku `environments\dev\common\config\main-local.php`
