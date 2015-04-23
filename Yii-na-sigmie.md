@@ -7,6 +7,16 @@
 ### Konfiguracja bazy danych
 - Należy poprawić dane dostępu do bazy danych w pliku `environments\dev\common\config\main-local.php`
 - Zainicjować środowisko z terminala na sigmie, `./init`.
+Przykładowa konfiguracja:
+```php
+        'db' => [
+            'class' => 'yii\db\Connection',
+            'dsn' => 'pgsql:host=localhost;dbname=(login na sigmie)',
+            'username' => '(login na sigmie)',
+            'password' => '(haslo na sigmie)',
+            'charset' => 'utf8',
+        ],
+```
 
 ### Migracja bazy danych ma PostgeSQL (opcjonalnie)
 - :green_book: http://www.yiiframework.com/doc-2.0/guide-db-migrations.html
