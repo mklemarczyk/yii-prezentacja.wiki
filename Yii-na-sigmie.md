@@ -47,7 +47,7 @@ class m150101_185401_create_news_table extends Migration
             'id' => Schema::TYPE_PK,
             'tytul' => Schema::TYPE_STRING . ' NOT NULL',
             'tresc' => Schema::TYPE_TEXT,
-            'uzytkownik_id' => Schema::TYPE_INT,
+            'uzytkownik_id' => Schema::TYPE_INTEGER,
         ]);
         
         $this->addForeignKey('FK_post_uzytkownik', 'post', 'uzytkownik_id', 'uzytkownik', 'id');
