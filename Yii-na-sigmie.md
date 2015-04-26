@@ -36,21 +36,21 @@ class m150101_185401_create_news_table extends Migration
 {
     public function safeUp()
     {
-        $this->createTable('uzytkownik', [
+        $this->createTable('{{użytkownik}}', [
             'id' => Schema::TYPE_PK,
             'imie' => Schema::TYPE_STRING . ' NOT NULL',
             'nazwisko' => Schema::TYPE_STRING . ' NOT NULL',
             'data_rejestracji' => Schema::TYPE_DATE . ' NOT NULL',
         ]);
 
-        $this->createTable('post', [
+        $this->createTable('{{post}}', [
             'id' => Schema::TYPE_PK,
             'tytul' => Schema::TYPE_STRING . ' NOT NULL',
             'tresc' => Schema::TYPE_TEXT,
             'uzytkownik_id' => Schema::TYPE_INTEGER,
         ]);
         
-        $this->addForeignKey('FK_post_uzytkownik', 'post', 'uzytkownik_id', 'uzytkownik', 'id');
+        $this->addForeignKey('FK_post_uzytkownik', '{{post}}', 'uzytkownik_id', '{{użytkownik}}', 'id');
     }
 
     public function safeDown()
