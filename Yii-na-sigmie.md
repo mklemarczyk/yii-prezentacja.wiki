@@ -24,7 +24,7 @@
 ### Migracja bazy danych ma PostgeSQL (opcjonalnie)
 - :green_book: http://www.yiiframework.com/doc-2.0/guide-db-migrations.html
 - :blue_book: http://www.yiiframework.com/doc-2.0/yii-db-schema.html
-- Tworzymy nowy plik w katalogu `console\migrations` o nazwie `m150101_185401_create_news_table.php`
+- Tworzymy nowy plik w katalogu `console\migrations` o nazwie `m150101_185401_create_tables.php` (Można do tego celu użyć polecenia `./yii migration/create create_tables`, które utworzy dla nas plik migracji.
 
 #### Definiujemy strukturę bazy danych zgodnie z formatem:
 ```php
@@ -32,7 +32,7 @@
 use yii\db\Schema;
 use yii\db\Migration;
 
-class m150101_185401_create_news_table extends Migration
+class m150101_185401_create_tables extends Migration
 {
     public function safeUp()
     {
@@ -55,8 +55,8 @@ class m150101_185401_create_news_table extends Migration
 
     public function safeDown()
     {
-        $this->dropTable('post');
-        $this->dropTable('uzytkownik');
+        $this->dropTable('{{post}}');
+        $this->dropTable('{{użytkownik}}');
     }
 }
 ```
