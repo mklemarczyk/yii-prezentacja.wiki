@@ -18,4 +18,7 @@ W przypadku problemów z uruchomieniem serwera proszę o stworzenie issue z pyta
 Na pytania dotyczące Yii będę odpowiadał po wykadzie.
 Wszystkie materiały opracowywane podczas wykadu będą tu dostępne.
 
+### Dalsze uwagi
 Najnowszą wersję Yii można znaleźć pod adresem: https://github.com/yiisoft/yii2/releases/
+
+Dodatkową pomoc można znaleźć w zgłoszeniach do prezentacji: https://github.com/mklemarczyk/yii-prezentacja/issues?q=is%3Aissue+is%3Aclosed
